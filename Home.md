@@ -19,11 +19,14 @@ pve-monitor uses proxmox-ve-api-perl Perl module. For the moment, use my fork as
 ### 1 Install needed software
 
 For Debian | Ubuntu
-`apt-get install git libjson-perl`
+`apt-get install git libjson-perl libwww-perl`
 
 ### 2 Install proxmox-ve-api-perl Perl Module
-`git clone git://github.com/dpiquet/proxmox-ve-api-perl.git`
+`git clone git://github.com/dpiquet/proxmox-ve-api-perl.git
+ cp -R proxmox-ve-api-perl/lib/Net/Proxmox /usr/lib/perl5/Net/`
 
 ### 3 Download pve-monitor
 
 `git clone git://github.com/dpiquet/pve-monitor.git`
+
+Now you can call it from Nagios
