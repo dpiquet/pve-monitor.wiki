@@ -36,7 +36,7 @@ git clone git://github.com/dpiquet/pve-monitor.git
 cp pve-monitor/pve-monitor.pl /usr/lib/nagios/plugins/
 ```
 
-### 4 Define a cluster in Nagios
+## Define a cluster in Nagios
 
 First, define the command:
 
