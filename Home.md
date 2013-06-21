@@ -19,14 +19,43 @@ pve-monitor uses proxmox-ve-api-perl Perl module. For the moment, use my fork as
 ### 1 Install needed software
 
 For Debian | Ubuntu
-    apt-get install git libjson-perl libwww-perl libio-socket-ssl-perl`
+    `apt-get install git libjson-perl libwww-perl libio-socket-ssl-perl`
 
 ### 2 Install proxmox-ve-api-perl Perl Module
 `git clone git://github.com/dpiquet/proxmox-ve-api-perl.git`
 `cp -R proxmox-ve-api-perl/lib/Net/Proxmox /usr/lib/perl5/Net/`
 
-### 3 Download pve-monitor
+### 3 Install pve-monitor
 
 `git clone git://github.com/dpiquet/pve-monitor.git`
+`cp pve-monitor/pve-monitor.pl /usr/lib/nagios/plugins/`
 
-Now you can call it from Nagios
+### 4 Define a cluster in Nagios
+
+First, define the command:
+
+Add a file pve-monitor.cfg to /etc/nagios-plugins/config/:
+
+define command{
+        command_name    check_pve_cluster_nodes
+        command_line    /usr/lib/nagios/plugins/pve-monitor.pl --config /root/pve-monitor/pve-monitor.conf --nodes'
+        }
+
+# 'check_pve_cluster_openvz command definition
+define command{
+        command_name    check_pve_cluster_openvz
+        command_line    /usr/lib/nagios/plugins/pve-monitor.pl --config /root/pve-monitor/pve-monitor.conf --openvz'
+        }
+
+# 'check_pve_cluster_qemu command definition
+define command{
+        command_name    check_pve_cluster_qemu
+        command_line    /usr/lib/nagios/plugins/pve-monitor.pl --config /root/pve-monitor/pve-monitor.conf --qemu'
+        }
+
+# 'check_pve_cluster_storage command definition
+define command{
+        command_name    check_pve_cluster_storage
+        command_line    /usr/lib/nagios/plugins/pve-monitor.pl --config /root/pve-monitor/pve-monitor.conf --storage'
+        }
+
