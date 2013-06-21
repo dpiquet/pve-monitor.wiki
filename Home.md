@@ -23,6 +23,7 @@ For Debian | Ubuntu
 
 ### 2 Install proxmox-ve-api-perl Perl Module
 `git clone git://github.com/dpiquet/proxmox-ve-api-perl.git
+
  cp -R proxmox-ve-api-perl/lib/Net/Proxmox /usr/lib/perl5/Net/`
 
 ### 3 Download pve-monitor
