@@ -36,7 +36,7 @@ First, define the command:
 
 Add a file pve-monitor.cfg to /etc/nagios-plugins/config/:
 
-`define command{
+```define command{
         command_name    check_pve_cluster_nodes
         command_line    /usr/lib/nagios/plugins/pve-monitor.pl --config /root/pve-monitor/pve-monitor.conf --nodes'
         }
@@ -57,4 +57,4 @@ define command{
 define command{
         command_name    check_pve_cluster_storage
         command_line    /usr/lib/nagios/plugins/pve-monitor.pl --config /root/pve-monitor/pve-monitor.conf --storage'
-        }`
+        }```
