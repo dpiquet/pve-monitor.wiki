@@ -27,8 +27,8 @@ For Debian | Ubuntu
 
 ### 3 Install pve-monitor
 
-`git clone git://github.com/dpiquet/pve-monitor.git`
-`cp pve-monitor/pve-monitor.pl /usr/lib/nagios/plugins/`
+``git clone git://github.com/dpiquet/pve-monitor.git
+cp pve-monitor/pve-monitor.pl /usr/lib/nagios/plugins/``
 
 ### 4 Define a cluster in Nagios
 
@@ -36,6 +36,7 @@ First, define the command:
 
 Add a file pve-monitor.cfg to /etc/nagios-plugins/config/:
 
+``
 define command{
         command_name    check_pve_cluster_nodes
         command_line    /usr/lib/nagios/plugins/pve-monitor.pl --config /root/pve-monitor/pve-monitor.conf --nodes'
@@ -58,4 +59,4 @@ define command{
         command_name    check_pve_cluster_storage
         command_line    /usr/lib/nagios/plugins/pve-monitor.pl --config /root/pve-monitor/pve-monitor.conf --storage'
         }
-
+``
