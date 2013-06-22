@@ -45,24 +45,24 @@ Add a file pve-monitor.cfg to /etc/nagios-plugins/config/:
 ```bash
 define command{
         command_name    check_pve_cluster_nodes
-        command_line    /usr/lib/nagios/plugins/pve-monitor.pl --config /root/pve-monitor/pve-monitor.conf --nodes
+        command_line    /usr/bin/perl /usr/lib/nagios/plugins/pve-monitor.pl --conf /etc/nagios3/pve-monitor.conf --nodes
         }
 
 # 'check_pve_cluster_openvz command definition
 define command{
         command_name    check_pve_cluster_openvz
-        command_line    /usr/lib/nagios/plugins/pve-monitor.pl --config /root/pve-monitor/pve-monitor.conf --openvz
+        command_line    /usr/bin/perl /usr/lib/nagios/plugins/pve-monitor.pl --conf /etc/nagios3/pve-monitor.conf --openvz
         }
 
 # 'check_pve_cluster_qemu command definition
 define command{
         command_name    check_pve_cluster_qemu
-        command_line    /usr/lib/nagios/plugins/pve-monitor.pl --config /root/pve-monitor/pve-monitor.conf --qemu
+        command_line    /usr/bin/perl /usr/lib/nagios/plugins/pve-monitor.pl --conf /etc/nagios3/pve-monitor.conf --qemu
         }
 
 # 'check_pve_cluster_storage command definition
 define command{
         command_name    check_pve_cluster_storage
-        command_line    /usr/lib/nagios/plugins/pve-monitor.pl --config /root/pve-monitor/pve-monitor.conf --storage
+        command_line    /usr/bin/perl /usr/lib/nagios/plugins/pve-monitor.pl --conf /etc/nagios3/pve-monitor.conf --storage
         }
 ```
