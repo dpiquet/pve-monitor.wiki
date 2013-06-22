@@ -75,6 +75,10 @@ The 'nodes' are used to request the pve api. the first to answer is asked for th
 
 See the example configuration file for syntax.
 
+Note: You can create a read only user on your nodes. To do so, log in your node and check Datacenter -> Users -> Add
+
+Then, go to permissions tab and give the user you just created the role PVEAuditor on path / (don't forget to check "propagate".
+
 Warning: the configuration file parser is quite silly, please keep it clean to avoid errors.
 
 ### Define your cluster in Nagios configuration
