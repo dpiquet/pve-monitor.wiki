@@ -65,7 +65,7 @@ define command{
 # 'check_pve_cluster_storage command definition
 define command{
         command_name    check_pve_cluster_storage
-        command_line    /usr/bin/perl /usr/lib/nagios/plugins/pve-monitor.pl --conf /etc/nagios3/pve-monitor.conf --storage
+        command_line    /usr/bin/perl /usr/lib/nagios/plugins/pve-monitor.pl --conf /etc/nagios3/pve-monitor.conf --storages
         }
 ```
 
