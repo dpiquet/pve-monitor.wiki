@@ -77,6 +77,8 @@ See the example configuration file for syntax.
 
 Note: You should create a read only user on your nodes. To do so, log in one of your cluster's nodes and check Datacenter -> Users -> Add
 
+If you used proxmox ve authentication server as realm, don't forget to set realm pve to pve-monitor configuration file.
+
 Then, go to permissions tab and give the user you just created the role PVEAuditor on path /cluster/resources .
 
 Warning: the configuration file parser is quite silly, please keep it clean to avoid errors.
