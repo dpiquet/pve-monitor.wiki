@@ -79,7 +79,7 @@ Note: You should create a read only user on your nodes. To do so, log in one of 
 
 If you used proxmox ve authentication server as realm, don't forget to set realm pve to pve-monitor configuration file.
 
-Then, go to permissions tab and give the user you just created the role PVEAuditor on path /cluster/resources .
+Then, go to permissions tab and give the user you just created the role PVEAuditor on path / with propagate.
 
 Warning: the configuration file parser is quite silly, please keep it clean to avoid errors.
 
