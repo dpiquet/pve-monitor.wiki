@@ -34,7 +34,9 @@ cp -R proxmox-ve-api-perl/lib/Net/Proxmox /usr/lib/perl5/Net/
 ### 3 Install pve-monitor
 
 ```bash
-git clone git://github.com/dpiquet/pve-monitor.git
+wget -O pve-monitor.tar.gz https://github.com/dpiquet/pve-monitor/archive/stable-1.0.tar.gz
+tar zxvf pve-monitor.tar.gz
+cd pve-monitor-stable-1.0/
 cp pve-monitor/pve-monitor.pl /usr/lib/nagios/plugins/
 ```
 
