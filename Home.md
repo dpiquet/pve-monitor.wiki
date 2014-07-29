@@ -5,6 +5,8 @@ pve-monitor is a nagios plugin to monitor proxmox VE clusters. It permits a comp
 
 Feel free to fork / contribute / report bugs ;-)
 
+This page describes how to use this plugin with Nagios. I think it is easy to adapt for shinken. You can edit this page if you want to improve this documentation by adding configuration steps for other systems/configurations or any other details.
+
 ## Features
     - centralised configuration
     - nodes monitoring
@@ -18,7 +20,7 @@ pve-monitor uses proxmox-ve-api-perl Perl module. For the moment, use my fork as
 
 ### 1 Install needed software
 
-This page describes how to use this plugin with Nagios. I think it is easy to adapt for shinken. You can edit this page if you want to improve this documentation by adding configuration steps for other systems/configurations or any other details.
+
 
 For Debian | Ubuntu
 ```bash
