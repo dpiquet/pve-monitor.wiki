@@ -24,7 +24,7 @@ pve-monitor uses proxmox-ve-api-perl Perl module. For the moment, use my fork as
 
 For Debian | Ubuntu
 ```bash
-apt-get install git libjson-perl libwww-perl libio-socket-ssl-perl
+apt-get install git libjson-perl libwww-perl libio-socket-ssl-perl libswitch-perl
 ```
 
 ### 2 Install proxmox-ve-api-perl Perl Module
