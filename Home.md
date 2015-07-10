@@ -36,10 +36,10 @@ cp -R proxmox-ve-api-perl/lib/Net/Proxmox /usr/lib/perl5/Net/
 ### 3 Install pve-monitor
 
 ```bash
-wget -O pve-monitor.tar.gz https://github.com/dpiquet/pve-monitor/archive/stable-1.0.tar.gz
+wget -O pve-monitor.tar.gz https://github.com/dpiquet/pve-monitor/archive/Stable-1.05.tar.gz
 tar zxvf pve-monitor.tar.gz
-cd pve-monitor-stable-1.0/
-cp pve-monitor/pve-monitor.pl /usr/lib/nagios/plugins/
+cd pve-monitor-Stable-1.05/
+cp pve-monitor.pl /usr/lib/nagios/plugins/
 ```
 
 ## Define a cluster in Nagios
