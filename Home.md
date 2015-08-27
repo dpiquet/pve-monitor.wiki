@@ -29,8 +29,7 @@ apt-get install git libjson-perl libwww-perl libio-socket-ssl-perl libswitch-per
 
 ### 2 Install proxmox-ve-api-perl Perl Module
 ```bash
-git clone git://github.com/dpiquet/proxmox-ve-api-perl.git
-cp -R proxmox-ve-api-perl/lib/Net/Proxmox /usr/lib/perl5/Net/
+cpan install Net::Proxmox::VE
 ```
 
 ### 3 Install pve-monitor
