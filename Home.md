@@ -35,9 +35,9 @@ cpan install Net::Proxmox::VE
 ### 3 Install pve-monitor
 
 ```bash
-wget -O pve-monitor.tar.gz https://github.com/dpiquet/pve-monitor/archive/Stable-1.05.tar.gz
+wget -O pve-monitor.tar.gz https://github.com/dpiquet/pve-monitor/archive/Stable-1.06.tar.gz
 tar zxvf pve-monitor.tar.gz
-cd pve-monitor-Stable-1.05/
+cd pve-monitor-Stable-1.06/
 cp pve-monitor.pl /usr/lib/nagios/plugins/
 ```
 
